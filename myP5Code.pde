@@ -12,9 +12,11 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-
-  
-
+ellipse(196, 200, 300, 300)
+ellipse(128, 184, 50, 50)
+ellipse(240, 184, 50, 50)
+ellipse(136, 173, 18, 18)
+ellipse(249, 173, 18, 18)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
