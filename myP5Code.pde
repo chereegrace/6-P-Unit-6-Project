@@ -12,11 +12,35 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-ellipse(196, 200, 300, 300)
+  //base cookie
+  fill(227,186,109)
+ellipse(196, 200, 300, 300);
+//base cookie eyes
+fill(0, 0, 0)
 ellipse(128, 184, 50, 50)
-ellipse(240, 184, 50, 50)
+ellipse(240, 184, 50, 50);
+// base mini cookie eye 
+fill(255, 255, 255)
 ellipse(136, 173, 18, 18)
-ellipse(249, 173, 18, 18)
+ellipse(249, 173, 18, 18);
+//base mouth
+fill(0, 0, 0)
+arc(184, 227, 40, 40, radians(0), radians(180));
+// base choc chip
+fill(92,58,18)
+ellipse(101, 272, 20, 20);
+ellipse(207, 308, 20, 20)
+ellipse(72, 174, 20, 20 )
+ellipse(125, 115, 20, 20)
+ellipse(226, 111, 20, 20)
+ellipse(282, 156, 20, 20)
+ellipse(287, 236, 20, 20)
+strokeWeight(7)
+point(184, 95)
+point(135,313)
+point(261,288)
+point(65,221)
+point(293,195)
 }
 
 //🟡Extra FUN Features Ms. Hall Added

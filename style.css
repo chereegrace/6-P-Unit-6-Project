@@ -9,7 +9,7 @@ html{
 
 #myCanvas {
   border-radius: 30px;
-  border: 15px double rgb(0, 0, 0);
+  border: 15px double rgb(112, 52, 52);
 }
 
 .container{
@@ -27,7 +27,7 @@ html{
   width: 400px;
   object-fit: contain;
   border-radius: 30px;
-  border: 15px double rgb(0, 0, 0);
+  border: 15px double rgb(105, 25, 25);
 }
 
 h1{
